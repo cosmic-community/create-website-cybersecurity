@@ -8,6 +8,7 @@ module.exports = {
     extend: {
       colors: {
         background: '#0a0e14',
+        foreground: '#e2e8f0',
         surface: '#11171f',
         'surface-light': '#1a2230',
         border: '#1f2937',
